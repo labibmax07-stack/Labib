@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TurboSpace</string>
+    <string name="nav_space">Game Space</string>
+    <string name="nav_boosters">Boosters</string>
+    <string name="nav_overlay">HUD Window</string>
+    <string name="nav_voice">Voice Lab</string>
+    <string name="overlay_channel_name">TurboSpace Floating HUD</string>
+    <string name="overlay_channel_desc">Keeps the rounded floating performance window active over games</string>
+    <string name="overlay_notif_title">TurboSpace HUD Active</string>
+    <string name="overlay_notif_text">Tap to return to Game Space or adjust your floating window</string>
+    <string name="overlay_action_stop">Close HUD</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_grant">Grant Permission</string>
+    <string name="perm_overlay_granted">Overlay Active</string>
+</resources>
